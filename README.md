@@ -27,16 +27,3 @@ This project demonstrates **full CRUD (Create, Read, Update, Delete) functionali
 
 ---
 
-## Screenshots
-
-**Dashboard View**
-
-![Dashboard Screenshot](screenshots/dashboard.png)
-
-**Create Note Form**
-
-![Create Note Screenshot](screenshots/create-note.png)
-
-**Edit/Delete Options**
-
-![Edit/Delete Screenshot](screenshots/edit-delete.png)
